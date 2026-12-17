@@ -1,0 +1,7 @@
+*.log
+*.smcl
+*.gph
+*.stswp
+~$*
+.DS_Store
+output/
