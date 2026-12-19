@@ -1,0 +1,5 @@
+do "do/00_setup"
+do "do/01_holt_yassine"
+do "do/02_decomposition_aziz"
+do "do/03_sales2_ma_exp_yassine"
+do "do/04_sales2_holt_aziz"
