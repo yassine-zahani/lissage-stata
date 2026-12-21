@@ -91,6 +91,6 @@ use `res3a', clear
 export delimited using "output/tables/p3a_comparaison.csv", replace
 restore
 
-log close
+
 log close
 
